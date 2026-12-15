@@ -55,7 +55,7 @@
 const SUPPORT_EMAIL = "support@amick.app";
 
 // Which apps appear on the site, in order. Add an id back to show it again.
-const SHOW = ["wren-workbook", "quoin-reader", "trailstripes", "robodraft", "clockbar"];
+const SHOW = ["trailstripes", "wren-workbook", "quoin-reader", "clockbar"];
 
 // Builds a device's screenshot set: shots/<prefix>-1.jpg, -2.jpg, …
 const shots = (device, ratio, prefix, count) =>
@@ -65,7 +65,7 @@ const allApps = [
   {
     id: "wren-workbook", name: "Wren Workbook", color: "#3f7cf5",
     tagline: "Notes and to-dos, one project at a time.",
-    status: "Coming soon", platforms: ["iPhone", "iPhone Duo", "iPad"],
+    status: "Available Now", platforms: ["iPhone", "iPhone Duo", "iPad"],
     features: [
       ["Notes that make to-dos", "Start a line with [ ] in any note and it becomes a to-do in that project's list, linked back to the note."],
       ["A clear Today", "What's due from every project in one list, late items first, with Upcoming for the weeks ahead."],
@@ -78,7 +78,7 @@ const allApps = [
       shots("iPhone Duo", 985 / 1400, "shots/wren-duo", 4),
       shots("iPad", 1050 / 1400, "shots/wren-ipad", 4),
     ],
-    appStore: "",
+    appStore: "https://apps.apple.com/us/app/wren-workbook/id6835073362",
     icon: `<img src="icons/wren-workbook.png" alt="">`
   },
   {
@@ -124,7 +124,6 @@ const allApps = [
       ["Make camp", "Set up camp to rest, pick the time of day and weather, and travel between your camps."],
     ],
     privacy: "No accounts, ads, analytics or tracking. Your progress stays on your device and syncs only through your own iCloud.",
-    support: "trailstripes-support.html",
     screenshots: [], appStore: "",
     icon: `<img src="icons/trailstripes.png" alt="">`
   },
