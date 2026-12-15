@@ -55,7 +55,7 @@
 const SUPPORT_EMAIL = "support@amick.app";
 
 // Which apps appear on the site, in order. Add an id back to show it again.
-const SHOW = ["wren-workbook", "quoin-reader", "robodraft", "clockbar"];
+const SHOW = ["wren-workbook", "quoin-reader", "trailstripes", "robodraft", "clockbar"];
 
 // Builds a device's screenshot set: shots/<prefix>-1.jpg, -2.jpg, …
 const shots = (device, ratio, prefix, count) =>
@@ -112,6 +112,21 @@ const allApps = [
     ],
     appStore: "https://apps.apple.com/us/app/quoin-reader/id6822760577",
     icon: `<img src="icons/quoin-reader.png" alt="">`
+  },
+  {
+    id: "trailstripes", name: "Trailstripes", color: "#e2975f",
+    tagline: "Cozy off-road driving on real trails. Earn your stripes.",
+    status: "Coming soon", platforms: ["iPhone", "iPhone Duo", "iPad", "Apple TV"],
+    features: [
+      ["Real trails", "Drive trails based on real places, starting with the slickrock of Moab."],
+      ["Off-road tools", "Shift into 4L, lock the differentials, air down your tires and winch off a tree when you're stuck."],
+      ["Earn your stripes", "Beat each trail for a bronze, silver or gold medal, and spend your coins on trucks and parts."],
+      ["Make camp", "Set up camp to rest, pick the time of day and weather, and travel between your camps."],
+    ],
+    privacy: "No accounts, ads, analytics or tracking. Your progress stays on your device and syncs only through your own iCloud.",
+    support: "trailstripes-support.html",
+    screenshots: [], appStore: "",
+    icon: `<img src="icons/trailstripes.png" alt="">`
   },
   {
     id: "clockbar", name: "ClockBar", color: "#a9d62f", round: true,
@@ -211,6 +226,7 @@ const DEVICE_ICONS = (() => {
     "iPhone Duo": svg('<rect x="2.5" y="4" width="9" height="16" rx="2"/><rect x="12.5" y="4" width="9" height="16" rx="2"/>'),
     "iPad": svg('<rect x="3.5" y="3" width="17" height="18" rx="2.5"/><path d="M11 18h2"/>'),
     "Mac": svg('<rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>'),
+    "Apple TV": svg('<rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20h8M12 16.5V20"/>'),
     "Apple Vision Pro": svg('<path d="M3 10.5c0-2.5 2-4 4.5-4h9c2.5 0 4.5 1.5 4.5 4v1.5c0 2.8-1.8 4.5-4 4.5-1.6 0-2.6-.8-3.3-1.9-.4-.6-1-.9-1.7-.9s-1.3.3-1.7.9c-.7 1.1-1.7 1.9-3.3 1.9-2.2 0-4-1.7-4-4.5z"/>'),
   };
 })();
@@ -265,6 +281,7 @@ function renderDetail(a) {
             <a class="button" href="${mail(a.name + " support")}">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Contact me
             </a>
+            ${a.support ? `<a class="link support-link" href="${a.support}">Common questions</a>` : ""}
           </div>
         </div>
       </section>

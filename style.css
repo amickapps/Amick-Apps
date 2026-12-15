@@ -266,3 +266,6 @@ footer a { color: var(--muted); }
 .doc h3 { font-size: 16px; margin: 26px 0 4px; color: var(--ink); }
 .doc h2 + p { margin-top: 0; }
 .doc .updated { color: var(--muted); font-size: 14px; }
+
+/* Optional link to an app's support page, beside Contact me */
+.card a.support-link { margin-left: 14px; }
